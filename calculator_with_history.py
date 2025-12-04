@@ -45,7 +45,7 @@ def calculate(user_input):
             return
         result = num1 / num2
     else:
-        print("Invalid Operator. Use only + - * /, use format (e.g - 5 + 5 = 10)")
+        print("Invalid Operator. Use only + - * /")
         return
 
     if result == int(result):
